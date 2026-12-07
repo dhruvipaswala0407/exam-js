@@ -4,7 +4,7 @@ let data_id = Number(url.get("id"));
 
 const $ = (id) => document.getElementById(id);
 //fetch all recode
-let productData = JSON.parse(localStorage.getItem("contactDetails")) || [];
+let productData = JSON.parse(localStorage.getItem("productDetails")) || [];
 
 
 //fine index
